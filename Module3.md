@@ -43,12 +43,12 @@ Partiendo de la primera plantilla básica mostrada anteriormente se pueden crear
 
 
 
-| Imagen	| Nombre	| Descripción|
-| ------------- |:-------------:| -----:|
-|![http://getbootstrap.com/examples/starter-template/]()  |Plantilla básica|Solamente contiene los archivos CSS y JavaScript compilados y un elemento .container |
-|![](http://getbootstrap.com/examples/theme/)  |Tema de Bootstrap|Página que utiliza el tema opcional de Bootstrap para mejorar la experiencia de los usuarios |
-|![](http://getbootstrap.com/examples/grid/)  |Rejilla|Varios ejemplos de rejillas con diferente división en columnas, anidamientos, etc.|
-|![](http://getbootstrap.com/examples/jumbotron/)  |Jumbotron|Contiene un elemento muy destacado llamado jumbotron, un menú de navegación y varias columnas |
+| Imagen|Nombre|Descripción|
+|-------|------|-----------|
+|![](https://librosweb.es/img/bootstrap_3/example-starter-template.jpg)  |Plantilla básica|Solamente contiene los archivos CSS y JavaScript compilados y un elemento .container |
+|![](https://librosweb.es/img/bootstrap_3/example-theme.jpg)  |Tema de Bootstrap|Página que utiliza el tema opcional de Bootstrap para mejorar la experiencia de los usuarios |
+|![](https://librosweb.es/img/bootstrap_3/example-grid.jpg)  |Rejilla|Varios ejemplos de rejillas con diferente división en columnas, anidamientos, etc.|
+|![](https://librosweb.es/img/bootstrap_3/example-jumbotron.jpg)  |Jumbotron|Contiene un elemento muy destacado llamado jumbotron, un menú de navegación y varias columnas |
 |![](https://librosweb.es/img/bootstrap_3/example-jumbotron-narrow.jpg)  |Jumbotron estrecho| Similar a la anterior, pero con un diseño personalizado más estrecho del habitual|
 
 
