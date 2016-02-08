@@ -45,11 +45,11 @@ Partiendo de la primera plantilla básica mostrada anteriormente se pueden crear
 
 | Imagen	| Nombre	| Descripción|
 | ------------- |:-------------:| -----:|
-|  |Plantilla básica|Solamente contiene los archivos CSS y JavaScript compilados y un elemento .container |
-|  |Tema de Bootstrap|Página que utiliza el tema opcional de Bootstrap para mejorar la experiencia de los usuarios |
-|  |Rejilla|Varios ejemplos de rejillas con diferente división en columnas, anidamientos, etc.|
-|  |Jumbotron|Contiene un elemento muy destacado llamado jumbotron, un menú de navegación y varias columnas |
-|  |Jumbotron estrecho| Similar a la anterior, pero con un diseño personalizado más estrecho del habitual|
+|![http://getbootstrap.com/examples/starter-template/]()  |Plantilla básica|Solamente contiene los archivos CSS y JavaScript compilados y un elemento .container |
+|![](http://getbootstrap.com/examples/theme/)  |Tema de Bootstrap|Página que utiliza el tema opcional de Bootstrap para mejorar la experiencia de los usuarios |
+|![](http://getbootstrap.com/examples/grid/)  |Rejilla|Varios ejemplos de rejillas con diferente división en columnas, anidamientos, etc.|
+|![](http://getbootstrap.com/examples/jumbotron/)  |Jumbotron|Contiene un elemento muy destacado llamado jumbotron, un menú de navegación y varias columnas |
+|![](https://librosweb.es/img/bootstrap_3/example-jumbotron-narrow.jpg)  |Jumbotron estrecho| Similar a la anterior, pero con un diseño personalizado más estrecho del habitual|
 
 
 
